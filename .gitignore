@@ -1,0 +1,9 @@
+# maxilang10/ts-utils
+node_modules/
+dist/
+.idea/
+.env.*.local
+Thumbs.db
+build/
+*.swo
+tmp/
